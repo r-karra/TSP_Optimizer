@@ -1,0 +1,6 @@
+{
+  "name": "AeroCollector: Drone Debris TSP Optimizer",
+  "description": "Interactive autonomous drone simulation for optimized debris collection using TSP algorithms, multi-drone coordination, and real-time telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
